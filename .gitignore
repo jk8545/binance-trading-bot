@@ -1,0 +1,13 @@
+# Environments
+venv/
+env/
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Log files (ignoring the active log, keeping the sample logs)
+trading_bot.log
